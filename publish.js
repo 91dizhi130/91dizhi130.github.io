@@ -42,7 +42,7 @@ var urls=[
 	'dkyteebo.cc',
 ];                                                                                                                  
 
-var JumpPage="https://zyzgpclcz.cc";
+var JumpPage="https://ubpvphgoqwu.cc";
 
 var newestUrls = [];
 
